@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【自售】2023 Toyota Yaris 經典特仕版 - 實跑2.8萬公里</title>
+    <style>
+        /* 基礎樣式重設 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* 頂部標題與價格 */
+        .hero {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 3px solid #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            color: #d82b2c; /* Toyota 標誌色或醒目顏色 */
+            font-size: 2.2em;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            font-size: 3em;
+            color: #007bff; /* 突出價格 */
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .price small {
+            font-size: 0.5em;
+            font-weight: normal;
+            color: #666;
+        }
+
+        .slogan {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* 圖片畫廊 */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.02);
+        }
+
+        /* 內容區塊 */
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 6px;
+        }
+
+        .section h2 {
+            border-left: 5px solid #d82b2c;
+            padding-left: 10px;
+            font-size: 1.8em;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        /* 規格表格 */
+        .specs table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .specs th, .specs td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .specs th {
+            background-color: #f9f9f9;
+            width: 35%;
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* 聯絡區塊 */
+        .contact {
+            text-align: center;
+            background-color: #e6f7ff;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .contact p {
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+
+        .contact .phone-number {
+            font-size: 1.8em;
+            color: #d82b2c;
+            font-weight: bold;
+        }
+
+        .line-qr img {
+            width: 150px;
+            height: 150px;
+            margin-top: 15px;
+            border: 1px solid #ccc;
+            padding: 5px;
+            background: #fff;
+        }
+
+        /* 頁尾標籤 */
+        .tags {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #777;
+        }
+        
+        .tags span {
+            display: inline-block;
+            background: #eee;
+            padding: 5px 10px;
+            border-radius: 15px;
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>【實跑 2.8 萬公里 自售】2023 Toyota Yaris 經典特仕版</h1>
+        <p class="slogan">車況優、里程低、誠售自用車，找保值代步車就這台！</p>
+        <div class="price">
+            NT$ 44.6 萬 <small> (可小議)</small>
+        </div>
+        <p>現場可看車、可試駕，喜歡再談，誠意出售。</p>
+    </div>
+
+    <h2>🌟 汽車實拍圖 (多角度、內裝與外觀)</h2>
+    <div class="gallery">
+        <img src="https://i.ibb.co/L5hY6sR/IMG-1909.png" alt="Yaris 正面全景">
+        <img src="https://i.ibb.co/h7h511D/IMG-1881.jpg" alt="Yaris 駕駛艙正面">
+        <img src="https://i.ibb.co/6P8Gf12/IMG-1880.jpg" alt="Yaris 駕駛座視角">
+        <img src="https://i.ibb.co/Wc0mHq8/IMG-1864.jpg" alt="Yaris 內裝全景">
+        <img src="https://i.ibb.co/5vXwW58/right-car-head-1.jpg" alt="Yaris 右車頭角度">
+        <img src="https://i.ibb.co/RzM8y1c/left-side-1.jpg" alt="Yaris 左前側角度">
+        <img src="https://i.ibb.co/Q8Q7cW2/right.jpg" alt="Yaris 右側角度">
+        <img src="https://i.ibb.co/N1g8s5c/left-1.jpg" alt="Yaris 左側角度">
+        <img src="https://i.ibb.co/M92hNcz/left-rear-1.jpg" alt="Yaris 左後側角度">
+    </div>
+
+    <div class="section">
+        <h2>✅ 車輛亮點與車主自述</h2>
+        <p>實跑僅 **28,000 公里**，車況非常乾淨整潔，**新車等級**。</p>
+        <ul>
+            <li>**完整保養紀錄：** 全程於 **Toyota 原廠定期保養**，紀錄完整可查，車況有保障。</li>
+            <li>**良好用車習慣：** 平時加油皆於中油直營站，保養觀念良好、無改裝、無事故。</li>
+            <li>**原廠保固中：** 仍在原廠四年 12 萬公里保固期內，讓您買得安心。</li>
+            <li>**用途單純：** 無事故、無泡水、**非營業用**，非常適合通勤代步或新手入門。</li>
+        </ul>
+        <p>🔥 找保值代步車就這台！**非車商、非代售，誠售自用車**。</p>
+    </div>
+
+    <div class="section specs">
+        <h2>🛠️ 核心車輛資料</h2>
+        <table>
+            <tr>
+                <th>年份／車款</th>
+                <td>2023 年 Toyota Yaris 1.5L 經典特仕版</td>
+            </tr>
+            <tr>
+                <th>里程數 (實跑)</th>
+                <td>28,000 公里</td>
+            </tr>
+            <tr>
+                <th>車身顏色</th>
+                <td>珍珠白</td>
+            </tr>
+            <tr>
+                <th>變速系統</th>
+                <td>自排</td>
+            </tr>
+            <tr>
+                <th>保養紀錄</th>
+                <td>Toyota 原廠定期保養 (完整)</td>
+            </tr>
+            <tr>
+                <th>車況保證</th>
+                <td>無事故、無泡水</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="contact">
+        <h2>📞 聯絡方式與看車資訊</h2>
+        <p>歡迎約時間看車，誠可談，讓您親自體驗車況。</p>
+        <p><strong>聯繫電話：</strong></p>
+        <p class="phone-number">0982-999-219</p>
+        <p><strong>看車地點：</strong> 高雄（地點可約）</p>
+        <p><strong>或加入我的 LINE 洽詢：</strong></p>
+        <div class="line-qr">
+            <img src="https://i.ibb.co/t3p1W29/9-C28-EF4-B-8-BDF-45-EF-B00-A-92-F308315-A8-D-1.jpg" alt="LINE QR Code">
+        </div>
+    </div>
+
+    <div class="tags">
+        <span>#ToyotaYaris</span>
+        <span>#Yaris經典特仕版</span>
+        <span>#Yaris自售</span>
+        <span>#高雄中古車</span>
+        <span>#代步車首選</span>
+        <span>#低里程好車</span>
+        <span>#原廠保養</span>
+        <span>#無事故車</span>
+        <span>#非車商</span>
+        <span>#誠售好車</span>
+    </div>
+
+</div>
+
+</body>
+</html>
